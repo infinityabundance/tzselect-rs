@@ -1,0 +1,33 @@
+# Detached fuzz crate: the empty [workspace] makes this its own workspace root,
+# so the parent tzselect-rs gate never compiles it.
+[package]
+name = "tzselect-rs-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[workspace]
+
+[dependencies]
+libfuzzer-sys = "0.4"
+
+[dependencies.tzselect-rs]
+path = ".."
+features = ["fuzzing"]
+
+[[bin]]
+name = "driver"
+path = "fuzz_targets/driver.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "posix_tz"
+path = "fuzz_targets/posix_tz.rs"
+test = false
+doc = false
+bench = false

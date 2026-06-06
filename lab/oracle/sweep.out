@@ -1,0 +1,4 @@
+continents=14 (geographic=10)
+enumerated 525 continent/country/region leaf paths
+==========================
+PASS=737 FAIL=0 TIME_DEPENDENT_CLASSIFIED=26 READ_EOF_HANG_CLASSIFIED=12

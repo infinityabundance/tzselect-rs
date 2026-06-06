@@ -1,0 +1,49 @@
+=== exit 0 ===
+=== stdout ===
+Europe/Paris
+
+=== stderr ===
+Please identify a location so that time zone rules can be set correctly.
+Please select a continent, ocean, "coord", "TZ", "time", or "now".
+ 1) Africa
+ 2) Americas
+ 3) Antarctica
+ 4) Arctic Ocean
+ 5) Asia
+ 6) Atlantic Ocean
+ 7) Australia
+ 8) Europe
+ 9) Indian Ocean
+10) Pacific Ocean
+11) coord - I want to use geographical coordinates.
+12) TZ - I want to specify the timezone using a proleptic TZ string.
+13) time - I know local time already.
+14) now - Like "time", but configure only for timestamps from now on.
+#? Please enter coordinates in ISO 6709 notation.
+For example, +4042-07403 stands for
+40 degrees 42 minutes north, 74 degrees 3 minutes west.
+Please select one of the following timezones,
+listed roughly in increasing order of distance from +4852+00220.
+ 1) France; Monaco
+ 2) Belgium; Luxembourg; Netherlands
+ 3) Britain (UK); Guernsey; Isle of Man; Jersey
+ 4) Andorra
+ 5) Switzerland; Büsingen; Liechtenstein
+ 6) Ireland
+ 7) Algeria
+ 8) Spain (mainland)
+ 9) most of Germany; Denmark; Norway; Sweden; Svalbard & Jan Mayen
+10) Czech Republic; Slovakia
+#? 
+Based on the following information:
+
+	coord +4852+00220
+	France; Monaco
+
+TZ='Europe/Paris' will be used.
+Selected time is now:	Mon Jan  1 00:00:00 UTC 2024.
+Universal Time is now:	Mon Jan  1 00:00:00 UTC 2024.
+Is the above information OK?
+1) Yes
+2) No
+#? 

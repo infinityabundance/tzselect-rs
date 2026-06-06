@@ -1,0 +1,84 @@
+=== exit 0 ===
+=== stdout ===
+Europe/Sofia
+
+=== stderr ===
+Please identify a location so that time zone rules can be set correctly.
+Please select a continent, ocean, "coord", "TZ", "time", or "now".
+ 1) Africa
+ 2) Americas
+ 3) Antarctica
+ 4) Arctic Ocean
+ 5) Asia
+ 6) Atlantic Ocean
+ 7) Australia
+ 8) Europe
+ 9) Indian Ocean
+10) Pacific Ocean
+11) coord - I want to use geographical coordinates.
+12) TZ - I want to specify the timezone using a proleptic TZ string.
+13) time - I know local time already.
+14) now - Like "time", but configure only for timestamps from now on.
+#? Please select a country whose clocks agree with yours.
+ 1) Albania
+ 2) Andorra
+ 3) Austria
+ 4) Belarus
+ 5) Belgium
+ 6) Bosnia & Herzegovina
+ 7) Britain (UK)
+ 8) Bulgaria
+ 9) Croatia
+10) Cyprus
+11) Czech Republic
+12) Denmark
+13) Estonia
+14) Finland
+15) France
+16) Germany
+17) Gibraltar
+18) Greece
+19) Guernsey
+20) Hungary
+21) Ireland
+22) Isle of Man
+23) Italy
+24) Jersey
+25) Latvia
+26) Liechtenstein
+27) Lithuania
+28) Luxembourg
+29) Malta
+30) Moldova
+31) Monaco
+32) Montenegro
+33) Netherlands
+34) North Macedonia
+35) Norway
+36) Poland
+37) Portugal
+38) Romania
+39) Russia
+40) San Marino
+41) Serbia
+42) Slovakia
+43) Slovenia
+44) Spain
+45) Sweden
+46) Switzerland
+47) Turkey
+48) Ukraine
+49) Vatican City
+50) Åland Islands
+#? 
+Based on the following information:
+
+	Bulgaria
+
+TZ='Europe/Sofia' will be used.
+Selected time is now:	Mon Jan  1 00:00:00 UTC 2024.
+Universal Time is now:	Mon Jan  1 00:00:00 UTC 2024.
+Is the above information OK?
+1) Yes
+2) No
+#? 

@@ -1,0 +1,31 @@
+[package]
+name = "tzselect-rs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Rust port of upstream tzselect.ksh — the interactive tzdb timezone selector"
+license = "Apache-2.0"
+repository = "https://github.com/infinityabundance/tzselect-rs"
+homepage = "https://github.com/infinityabundance/tzselect-rs"
+authors = ["infinityabundance"]
+keywords = ["tzdb", "timezone", "tzselect", "iana", "tz"]
+categories = ["command-line-utilities"]
+readme = "README.md"
+exclude = ["lab/", "reports/", "fuzz/", "tests/fixtures/oracle/", ".gitignore", "STATUS.md"]
+
+[[bin]]
+name = "tzselect-rs"
+path = "src/main.rs"
+
+[features]
+fuzzing = []
+
+# No runtime dependencies: tzselect.ksh is shell + POSIX awk; this port replaces
+# both with native Rust (no regex crate — the POSIX-TZ grammar is hand-parsed).
+# `date` is shelled out exactly as the script does (faithful), like the upstream.
+
+[profile.release]
+overflow-checks = true
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(kani)'] }

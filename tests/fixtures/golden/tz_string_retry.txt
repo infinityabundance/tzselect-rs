@@ -1,0 +1,40 @@
+=== exit 0 ===
+=== stdout ===
+EST5EDT,M3.2.0,M11.1.0
+
+=== stderr ===
+Please identify a location so that time zone rules can be set correctly.
+Please select a continent, ocean, "coord", "TZ", "time", or "now".
+ 1) Africa
+ 2) Americas
+ 3) Antarctica
+ 4) Arctic Ocean
+ 5) Asia
+ 6) Atlantic Ocean
+ 7) Australia
+ 8) Europe
+ 9) Indian Ocean
+10) Pacific Ocean
+11) coord - I want to use geographical coordinates.
+12) TZ - I want to specify the timezone using a proleptic TZ string.
+13) time - I know local time already.
+14) now - Like "time", but configure only for timestamps from now on.
+#? Please enter the desired value of the TZ environment variable.
+For example, AEST-10 is abbreviated AEST and is 10 hours
+ahead (east) of Greenwich, with no daylight saving time.
+'bad!!' is not a conforming POSIX proleptic TZ string.
+Please enter the desired value of the TZ environment variable.
+For example, AEST-10 is abbreviated AEST and is 10 hours
+ahead (east) of Greenwich, with no daylight saving time.
+
+Based on the following information:
+
+	TZ='EST5EDT,M3.2.0,M11.1.0'
+
+TZ='EST5EDT,M3.2.0,M11.1.0' will be used.
+Selected time is now:	Mon Jan  1 00:00:00 UTC 2024.
+Universal Time is now:	Mon Jan  1 00:00:00 UTC 2024.
+Is the above information OK?
+1) Yes
+2) No
+#? 

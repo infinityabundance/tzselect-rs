@@ -1,0 +1,118 @@
+=== exit 0 ===
+=== stdout ===
+America/New_York
+
+=== stderr ===
+Please identify a location so that time zone rules can be set correctly.
+Please select a continent, ocean, "coord", "TZ", "time", or "now".
+ 1) Africa
+ 2) Americas
+ 3) Antarctica
+ 4) Arctic Ocean
+ 5) Asia
+ 6) Atlantic Ocean
+ 7) Australia
+ 8) Europe
+ 9) Indian Ocean
+10) Pacific Ocean
+11) coord - I want to use geographical coordinates.
+12) TZ - I want to specify the timezone using a proleptic TZ string.
+13) time - I know local time already.
+14) now - Like "time", but configure only for timestamps from now on.
+#? Please select a country whose clocks agree with yours.
+ 1) Anguilla
+ 2) Antigua & Barbuda
+ 3) Argentina
+ 4) Aruba
+ 5) Bahamas
+ 6) Barbados
+ 7) Belize
+ 8) Bolivia
+ 9) Brazil
+10) Canada
+11) Caribbean NL
+12) Cayman Islands
+13) Chile
+14) Colombia
+15) Costa Rica
+16) Cuba
+17) Curaçao
+18) Dominica
+19) Dominican Republic
+20) Ecuador
+21) El Salvador
+22) French Guiana
+23) Greenland
+24) Grenada
+25) Guadeloupe
+26) Guatemala
+27) Guyana
+28) Haiti
+29) Honduras
+30) Jamaica
+31) Martinique
+32) Mexico
+33) Montserrat
+34) Nicaragua
+35) Panama
+36) Paraguay
+37) Peru
+38) Puerto Rico
+39) St Barthelemy
+40) St Kitts & Nevis
+41) St Lucia
+42) St Maarten (Dutch)
+43) St Martin (French)
+44) St Pierre & Miquelon
+45) St Vincent
+46) Suriname
+47) Trinidad & Tobago
+48) Turks & Caicos Is
+49) United States
+50) Uruguay
+51) Venezuela
+52) Virgin Islands (UK)
+53) Virgin Islands (US)
+#? Please select one of the following timezones.
+ 1) Eastern (most areas)
+ 2) Eastern - MI (most areas)
+ 3) Eastern - KY (Louisville area)
+ 4) Eastern - KY (Wayne)
+ 5) Eastern - IN (most areas)
+ 6) Eastern - IN (Da, Du, K, Mn)
+ 7) Eastern - IN (Pulaski)
+ 8) Eastern - IN (Crawford)
+ 9) Eastern - IN (Pike)
+10) Eastern - IN (Switzerland)
+11) Central (most areas)
+12) Central - IN (Perry)
+13) Central - IN (Starke)
+14) Central - MI (Wisconsin border)
+15) Central - ND (Oliver)
+16) Central - ND (Morton rural)
+17) Central - ND (Mercer)
+18) Mountain (most areas)
+19) Mountain - ID (south), OR (east)
+20) MST - AZ (most areas), Creston BC
+21) Pacific
+22) Alaska (most areas)
+23) Alaska - Juneau area
+24) Alaska - Sitka area
+25) Alaska - Annette Island
+26) Alaska - Yakutat
+27) Alaska (west)
+28) Alaska - western Aleutians
+29) Hawaii
+#? 
+Based on the following information:
+
+	United States
+	Eastern (most areas)
+
+TZ='America/New_York' will be used.
+Selected time is now:	Mon Jan  1 00:00:00 UTC 2024.
+Universal Time is now:	Mon Jan  1 00:00:00 UTC 2024.
+Is the above information OK?
+1) Yes
+2) No
+#? 
